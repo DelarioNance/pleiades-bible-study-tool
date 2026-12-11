@@ -1,0 +1,86 @@
+Description,Action,Content,Book Chapter:Verse (Depth) -> Book Chapter:Verse
+Book dropdown is visible when defaults are not provided,Initialization,Book,N/A
+Book dropdown is visible when defaults are provided,Initialization,Book,Genesis 1:1
+Correct book dropdown option list when defaults are not provided,Initialization,Book,N/A
+Correct book dropdown option list when defaults are provided,Initialization,Book,Genesis 1:1
+Correct default book is selected when defaults are not provided,Initialization,Book,N/A
+Correct default book is selected when defaults are provided,Initialization,Book,Genesis 1:1
+Correct default book is selected when defaults are provided,Initialization,Book,Genesis 50:26
+Correct default book is selected when defaults are provided,Initialization,Book,Matthew 1:25
+Correct default book is selected when defaults are provided,Initialization,Book,Matthew 28:1
+Correct default book is selected when defaults are provided,Initialization,Book,Revelation 1:1
+Correct default book is selected when defaults are provided,Initialization,Book,Revelation 22:21
+Chapter dropdown is visible when defaults are provided,Initialization,Chapter,Genesis 1:1
+Chapter dropdown is visible when defaults are not provided,Initialization,Chapter,N/A
+Correct chapter dropdown option list when defaults are provided,Initialization,Chapter,2 Chronicles 18:31
+Correct chapter dropdown option list when defaults are not provided,Initialization,Chapter,N/A
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Genesis 1:1
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Genesis 50:26
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Matthew 1:25
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Matthew 28:1
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Revelation 1:1
+Correct default chapter selected when defaults are provided,Initialization,Chapter,Revelation 22:21
+Correct default chapter selected when defaults are not provided,Initialization,Chapter,N/A
+Verse dropdown is visible when defaults are provided,Initialization,Verse,Genesis 1:1
+Verse dropdown is visible when defaults are not provided,Initialization,Verse,N/A
+Correct verse dropdown option list when defaults are provided,Initialization,Verse,2 Chronicles 18:31
+Correct verse dropdown option list when defaults are not provided,Initialization,Verse,N/A
+Correct default verse selected when defaults are provided,Initialization,Verse,Genesis 1:1
+Correct default verse selected when defaults are provided,Initialization,Verse,Genesis 50:26
+Correct default verse selected when defaults are provided,Initialization,Verse,Matthew 1:25
+Correct default verse selected when defaults are provided,Initialization,Verse,Matthew 28:1
+Correct default verse selected when defaults are provided,Initialization,Verse,Revelation 1:1
+Correct default verse selected when defaults are provided,Initialization,Verse,Revelation 22:21
+Correct default verse selected when defaults are not provided,Initialization,Verse,N/A
+Correct depth dropdown option list when defaults are provided,Initialization,Depth,2 Chronicles 18:31 (3)
+Correct depth dropdown option list when defaults are not provided,Initialization,Depth,N/A
+Correct default depth selected when defaults are provided,Initialization,Depth,Genesis 1:1 (1)
+Correct default depth selected when defaults are provided,Initialization,Depth,Genesis 50:26 (3)
+Correct default depth selected when defaults are provided,Initialization,Depth,Matthew 1:25 (3)
+Correct default depth selected when defaults are provided,Initialization,Depth,Matthew 28:1 (1)
+Correct default depth selected when defaults are provided,Initialization,Depth,Revelation 1:1 (1)
+Correct default depth selected when defaults are provided,Initialization,Depth,Revelation 22:21 (3)
+Correct default depth selected when defaults are not provided,Initialization,Depth,N/A
+Same book selection does not change UI,Selection,Book,Genesis 1:1
+Same book selection does not change UI,Selection,Book,Genesis 50:26
+Same book selection does not change UI,Selection,Book,Matthew 1:25
+Same book selection does not change UI,Selection,Book,Matthew 28:1
+Same book selection does not change UI,Selection,Book,Revelation 1:1
+Same book selection does not change UI,Selection,Book,Revelation 22:21
+Different book selection changes UI correctly,Selection,Book,Genesis 1:1 -> Obadiah 1:1
+Different book selection changes UI correctly,Selection,Book,Genesis 1:10 -> Revelation 1:1
+Different book selection changes UI correctly,Selection,Book,Obadiah 1:1 -> Genesis 1:1
+Different book selection changes UI correctly,Selection,Book,Revelation 9:4 -> Genesis 1:1
+Different book selection changes UI correctly,Selection,Book,Revelation 9:21 -> Obadiah 1:1
+Different book selection changes UI correctly,Selection,Book,Genesis 22:1 -> Obadiah 1:1
+Different book selection changes UI correctly,Selection,Book,Revelation 22:21 -> Obadiah 1:1
+Same chapter selection does not change UI,Selection,Chapter,Genesis 1:1
+Same chapter selection does not change UI,Selection,Chapter,Genesis 50:26
+Same chapter selection does not change UI,Selection,Chapter,Matthew 1:25
+Same chapter selection does not change UI,Selection,Chapter,Matthew 28:1
+Same chapter selection does not change UI,Selection,Chapter,Revelation 1:1
+Same chapter selection does not change UI,Selection,Chapter,Revelation 22:21
+Different chapter selection changes UI correctly,Selection,Chapter,Genesis 1:1 -> Genesis 50:1
+Different chapter selection changes UI correctly,Selection,Chapter,Genesis 1:10 -> Genesis 17:1
+Different chapter selection changes UI correctly,Selection,Chapter,Matthew 1:1 -> Matthew 2:1
+Different chapter selection changes UI correctly,Selection,Chapter,Revelation 9:4 -> Revelation 22:1
+Different chapter selection changes UI correctly,Selection,Chapter,Revelation 9:21 -> Revelation 1:1
+Different chapter selection changes UI correctly,Selection,Chapter,Genesis 22:1 -> Genesis 1:1
+Different chapter selection changes UI correctly,Selection,Chapter,Revelation 22:21 -> Revelation 21:1
+Same verse selection does not change UI,Selection,Verse,Genesis 1:1
+Same verse selection does not change UI,Selection,Verse,Genesis 50:26
+Same verse selection does not change UI,Selection,Verse,Matthew 1:25
+Same verse selection does not change UI,Selection,Verse,Matthew 28:1
+Same verse selection does not change UI,Selection,Verse,Revelation 1:1
+Same verse selection does not change UI,Selection,Verse,Revelation 22:21
+Different verse selection changes UI correctly,Selection,Verse,Genesis 1:1 -> Genesis 1:31
+Different verse selection changes UI correctly,Selection,Verse,Genesis 1:10 -> Genesis 1:2
+Different verse selection changes UI correctly,Selection,Verse,Obadiah 1:1 -> Obadiah 1:15
+Different verse selection changes UI correctly,Selection,Verse,Revelation 9:4 -> Revelation 9:11
+Different verse selection changes UI correctly,Selection,Verse,Revelation 9:21 -> Revelation 9:1
+Different verse selection changes UI correctly,Selection,Verse,Genesis 22:1 -> Genesis 22:1
+Different verse selection changes UI correctly,Selection,Verse,Revelation 22:21 -> Revelation 22:1
+Submission does not break UI,Submission,N/A,N/A
+Submission displays correct results,Submission,N/A,single_layer_mock.json
+Submission displays correct results,Submission,N/A,dense_tree_mock.json
+Submission displays correct results,Submission,N/A,no_tree_mock.json
